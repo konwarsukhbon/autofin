@@ -5,6 +5,7 @@ import Header from "../components/header.jsx";
 import { ClerkProvider } from "@clerk/nextjs";
 import { Toaster } from "sonner";
 import Script from "next/script";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -39,6 +40,7 @@ export default function RootLayout({ children }) {
               </div>
             </div>
           </footer>
+          <SpeedInsights />
         </body>
       </html>
     </ClerkProvider>
